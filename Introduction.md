@@ -11,7 +11,3 @@ Transform your Digital Combat Simulator (DCS) server into a fully interactive, r
 * 🎨 Custom themes + Docker magic
 
 👉 No more boring logs — just battle-ready insights.
-
-
-
-Brought to you by [VFS-252 Sky Pirates](https://skypirates.uk) & [503rd Blacksheep](https://503rdblacksheep.com/)
