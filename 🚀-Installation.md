@@ -10,7 +10,7 @@
 * ✅ [DCSServerBot by Special K](https://github.com/Special-K-s-Flightsim-Bots/DCSServerBot/releases) with REST API enabled
 * ✅ PHP 8.3+ web server OR Docker
 
-## :ballot_box_with_check: Required PHP Extensions
+## ☑️ Required PHP Extensions
 
 We recommend you have all these extensions enabled to maximise the ability's of the website.
 
