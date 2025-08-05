@@ -70,3 +70,9 @@ Your structure should look like this:
 
 7. Access The Webpage with http://localhost/
 $${\color{orange}(Remember \space To \space Port \space Forward \space The \space Web \space Server\space Port \space Port: 80)}$$
+
+## 🌐 Shared Web Hosting
+
+1. Download The Latest Release
+2. Upload the contents of your dcs-stats folder to your desired hosting provider.
+3. Access via http://yourdomain.com
