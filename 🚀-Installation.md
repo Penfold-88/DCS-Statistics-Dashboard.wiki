@@ -7,7 +7,7 @@
 
 ## 🔧 Prerequisites
 
-* ✅ [DCSServerBot by Special K](https://github.com/Special-K-s-Flightsim-Bots/DCSServerBot/releases) with REST API enabled
+* ✅ [DCSServerBot by Special K](https://github.com/Special-K-s-Flightsim-Bots/DCSServerBot/releases) with [REST API](https://github.com/Special-K-s-Flightsim-Bots/DCSServerBot/blob/master/plugins/restapi/README.md) enabled
 * ✅ PHP 8.3+ web server OR Docker
 
 ## ☑️ Required PHP Extensions
