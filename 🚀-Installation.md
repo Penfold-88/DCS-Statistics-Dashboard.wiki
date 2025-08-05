@@ -48,5 +48,7 @@ The Docker setup automatically:
 * ✅ Configures the web server
 * ✅ No manual configuration needed!
 
-## 💻 Xampp Installation
+## 💻 XAMPP Installation (Windows)
 
+1. [Download XAMPP](https://www.apachefriends.org/download.html)
+2. Install to its default location.
