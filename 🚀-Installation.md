@@ -51,4 +51,22 @@ The Docker setup automatically:
 ## 💻 XAMPP Installation (Windows)
 
 1. [Download XAMPP](https://www.apachefriends.org/download.html)
-2. Install to its default location.
+2. Install to its default location
+3. To Improve Security This Step is recommended.
+<img width="735" height="465" alt="image" src="https://github.com/user-attachments/assets/b2490343-0dd1-4f7f-92a2-ea7eb989613d" />
+
+Use the mysqladmin command-line utility to alter the MySQL/MariaDB password, using the following syntax:
+```bash
+mysqladmin --user=root password "newpassword"
+```
+4. Delete The Contents of C:\xampp\htdocs
+5. Upload all the files inside dcs-stats from your download.
+Your structure should look like this:
+<img width="688" height="613" alt="image" src="https://github.com/user-attachments/assets/6abf4b1e-90aa-4aaf-aeac-40d94e0761e8" />
+
+6. Start Your Server & Enable The Services.
+
+<img width="659" height="430" alt="image" src="https://github.com/user-attachments/assets/58552a5a-c25c-4b83-8aa8-5a9b51597af6" />
+
+7. Access The Webpage with http://localhost/
+$${\color{orange}(Remember \space To \space Port \space Forward \space The \space Web \space Server\space Port \space Port: 80)}$$
