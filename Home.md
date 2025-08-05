@@ -1,1 +1,1 @@
-Welcome to the DCS-Statistics-Dashboard wiki!
+![WhatsApp Image 2025-08-05 at 19 05 32_03c6555c](https://github.com/user-attachments/assets/b609e4e9-c811-46b6-a889-0863b95bb4ed)
