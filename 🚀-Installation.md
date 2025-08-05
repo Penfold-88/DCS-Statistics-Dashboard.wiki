@@ -47,3 +47,6 @@ The Docker setup automatically:
 * ✅ Initializes the database
 * ✅ Configures the web server
 * ✅ No manual configuration needed!
+
+## 💻 Xampp Installation
+
