@@ -19,3 +19,31 @@ We recommend you have all these extensions enabled to maximise the ability's of 
 | zip  | extension=zip  | Required for `Backup & update` to function  |
 | curl | extension=curl  | Required for `API's` to function  |
 | pdo_mysql | extension=pdo_mysql | Required for `Storage` to function if sql enabled |
+
+## 🐳 Docker Installation
+
+1. [Download Docker](https://www.docker.com/)
+2. Install Docker
+3. Clone the repository
+```bash
+git clone https://github.com/Penfold-88/DCS-Statistics-Website-Uploader.git
+```
+4. Enter The Directory
+```bash
+cd DCS-Statistics-Website-Uploader
+```
+5. Start with Docker (that's it!)
+```bash
+docker compose up -d
+```
+
+Access at http://localhost:8080
+$${\color{orange}(Remember \space To \space Port \space Forward \space The \space Web \space Server\space Port)}$$
+
+The Docker setup automatically:
+
+* ✅ Creates all required directories
+* ✅ Sets proper permissions
+* ✅ Initializes the database
+* ✅ Configures the web server
+* ✅ No manual configuration needed!
