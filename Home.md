@@ -13,3 +13,19 @@ Transform your Digital Combat Simulator (DCS) server into a fully interactive, r
 🎨 Custom themes + Docker magic
 
 👉 No more boring logs — just battle-ready insights.
+
+##  📸 Modern Dashboard Preview
+
+Experience a professional-grade statistics platform featuring:
+
+🏆 Top 10 Leaderboards with trophy displays and combat rankings
+
+💰 Credits System with unified pilot card interface
+
+👨‍✈️ Individual Pilot Profiles with dynamic statistics and combat charts
+
+🛡️ Squadron Management with member tracking (optional)
+
+🖥️ Live Server Status with mission info and mod displays
+
+🎯 Unified Search - Find pilots instantly across all pages
