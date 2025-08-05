@@ -1,1 +1,1 @@
-Brought to you by [VFS-252 Sky Pirates](https://skypirates.uk/) & [503rd Blacksheep](https://503rdblacksheep.com/)
+Brought to you by [VFS-252 Sky Pirates](https://skypirates.uk/) & [503rd Blacksheep](https://503rdblacksheep.com/) 
