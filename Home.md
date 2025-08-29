@@ -3,4 +3,6 @@
 [![Security](https://img.shields.io/badge/🔒_Security-Enterprise_Grade-red?style=for-the-badge)](#-security-features)
 [![Responsive](https://img.shields.io/badge/📱_Design-Fully_Responsive-purple?style=for-the-badge)](#-responsive-design)
 
+<p align="center">
 <img width="512" height="512" alt="DCS Statistics Dashboard Logo" src="https://github.com/user-attachments/assets/2a685a5c-9847-4b31-92aa-55d0f88d8209" />
+</p>
