@@ -18,7 +18,6 @@ This wiki is for squadron owners, server admins, testers, and contributors who w
 | 🌍 Translate | [Language Support](Language-Support) |
 | 🔄 Maintain | [Updates and Backups](Updates-and-Backups) |
 | 🔐 Protect | [Security and Privacy](Security-and-Privacy) |
-| 🧪 Showcase | [Demo Mode](Demo-Mode) |
 | 🧰 Fix | [Troubleshooting](Troubleshooting) |
 | ✅ Test | [Tester Checklist](Tester-Checklist) |
 | 🚀 Release | [V1.2 Release Notes](V1.2-Release-Notes) |
