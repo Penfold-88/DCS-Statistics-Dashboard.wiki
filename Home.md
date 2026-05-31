@@ -4,5 +4,5 @@
 [![Responsive](https://img.shields.io/badge/📱_Design-Fully_Responsive-purple?style=for-the-badge)](#-responsive-design)
 
 <p align="center">
-<img width="512" height="512" alt="DCS Statistics Dashboard Logo" src="https://github.com/user-attachments/assets/2a685a5c-9847-4b31-92aa-55d0f88d8209" />
+<img width="1024" height="1024" alt="New-Stats-Logo-Transparent" src="https://github.com/user-attachments/assets/2d77261f-3c0b-4bab-a515-c47f5a232118" />
 </p>
