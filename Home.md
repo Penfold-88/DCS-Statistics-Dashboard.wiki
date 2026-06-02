@@ -11,6 +11,7 @@ This wiki is for squadron owners, server admins, testers, and contributors who w
 | Area | Page |
 | --- | --- |
 | 🚀 Install | [Installation](Installation) |
+| 🐳 Container | [Docker Deployment](Docker-Deployment) |
 | ⚙️ Configure | [Admin Panel](Admin-Panel) |
 | 🔌 Connect | [API Setup](API-Setup) |
 | 🎚️ Control | [Site Features](Site-Features) |
@@ -18,6 +19,7 @@ This wiki is for squadron owners, server admins, testers, and contributors who w
 | 🌍 Translate | [Language Support](Language-Support) |
 | 🔄 Maintain | [Updates and Backups](Updates-and-Backups) |
 | 🔐 Protect | [Security and Privacy](Security-and-Privacy) |
+| 🧪 Showcase | [Demo Mode](Demo-Mode) |
 | 🧰 Fix | [Troubleshooting](Troubleshooting) |
 | ✅ Test | [Tester Checklist](Tester-Checklist) |
 | 🚀 Release | [V1.2 Release Notes](V1.2-Release-Notes) |
@@ -48,10 +50,11 @@ It provides a public-facing statistics website with:
 If this is your first install:
 
 1. Read [Installation](Installation).
-2. Configure [API Setup](API-Setup).
-3. Check [Site Features](Site-Features).
-4. Customise [Themes and Branding](Themes-and-Branding).
-5. Review [Security and Privacy](Security-and-Privacy).
+2. Use [Docker Deployment](Docker-Deployment) if you prefer containers.
+3. Configure [API Setup](API-Setup).
+4. Check [Site Features](Site-Features).
+5. Customise [Themes and Branding](Themes-and-Branding).
+6. Review [Security and Privacy](Security-and-Privacy).
 
 If you are updating from an older version:
 
