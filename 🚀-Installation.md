@@ -77,9 +77,9 @@ dcs-stats/site-config/data/
 
 ## 🐳 Docker Notes
 
-Docker files are currently kept at the repository root for compatibility.
+Docker files are now kept in the repository `docker/` folder so the main project root stays cleaner.
 
-For now, follow the Docker section in the main `README.md`. Docker may be reworked in a future release.
+For Docker installs, see [Docker Deployment](Docker-Deployment).
 
 ---
 
