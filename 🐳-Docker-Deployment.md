@@ -36,7 +36,14 @@ Copy and run:
 ```bash
 git clone https://github.com/Penfold-88/DCS-Statistics-Dashboard.git
 cd DCS-Statistics-Dashboard
+cp .env.example .env
 docker compose -f docker/docker-compose.yml up -d --build
+```
+
+On Windows PowerShell, use:
+
+```powershell
+Copy-Item .env.example .env
 ```
 
 Then open:
@@ -59,6 +66,8 @@ The Docker image includes the tools and PHP extensions needed for the dashboard 
 - git command-line tool for Git status checks
 - production OPcache defaults for public internet-facing installs
 
+The `.env` file only controls Docker runtime settings such as the public port, PHP limits, OPcache behaviour, logs, health checks, and resource limits. Required PHP extensions and command-line tools are built into the Docker image.
+
 ---
 
 ## ▶️ Start From An Existing Checkout
@@ -79,7 +88,13 @@ http://localhost:8080
 
 ## 🔧 Change The Public Port
 
-Create or edit `.env` in the repository root:
+Copy the example environment file if you have not already:
+
+```bash
+cp .env.example .env
+```
+
+Then edit `.env` in the repository root:
 
 ```text
 WEB_PORT=8090
