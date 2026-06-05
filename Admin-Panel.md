@@ -53,3 +53,8 @@ Use the Admins and Permissions sections to manage access carefully.
 
 ---
 
+## 🧪 Demo Mode
+
+When `.demo` exists, sensitive actions are restricted for public showcase installs.
+
+See [Demo Mode](Demo-Mode).

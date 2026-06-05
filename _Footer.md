@@ -1,1 +1,0 @@
-Requires The [DCS Server Bot By Special K](https://github.com/Special-K-s-Flightsim-Bots/DCSServerBot)

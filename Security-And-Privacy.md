@@ -28,6 +28,8 @@ The DCSServerBot API key, API host details, and sensitive settings stay server-s
 
 Optional DCSServerBot API key support is available and recommended where possible.
 
+For Docker or server-managed installs, the API key can be supplied through `DCSBOT_API_KEY`. When this environment variable is set, it is used at runtime instead of the saved JSON key, which keeps the key out of `site-config/data/api_config.json`.
+
 ---
 
 ## 📁 Protected Files And Folders

@@ -19,7 +19,7 @@ Admin Panel -> Settings -> API Settings
 Typical local network example:
 
 ```text
-192.168.0.0:9876
+192.168.0.5:9876
 ```
 
 Domain example:
@@ -43,6 +43,14 @@ DCSServerBot API Key
 ```
 
 If your bot has no API key configured, leave the field blank.
+
+For Docker or server-managed installs, you can keep the API key out of the saved JSON config by setting an environment variable:
+
+```env
+DCSBOT_API_KEY=your_key_here
+```
+
+When `DCSBOT_API_KEY` is present, the dashboard uses it for API requests and ignores the saved API key field. The API Settings page will show a notice when this override is active.
 
 ---
 

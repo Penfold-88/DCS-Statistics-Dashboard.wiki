@@ -20,6 +20,8 @@ This page covers a standard browser-based installation of DCS Statistics Dashboa
 - Network access from the web server to the DCSServerBot API host and port
 - Optional but recommended: DCSServerBot API key
 
+Docker or server-managed installs can also provide the API key with `DCSBOT_API_KEY`. When set, this environment variable is used instead of the saved JSON key.
+
 ---
 
 ## ✨ Fresh Install
